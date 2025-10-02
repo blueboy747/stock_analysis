@@ -1,0 +1,8 @@
+name: stock_analysis
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - ipykernel
+  - notebook
+prefix: /Users/ashwinsrinivas/Documents/Anaconda/anaconda3/envs/stock_analysis
